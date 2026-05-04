@@ -1,0 +1,27 @@
+# ─── .NET ───────────────────────────────────
+api/**/bin/
+api/**/obj/
+api/**/*.user
+api/.vs/
+api/**/.vs/
+
+# ─── Angular ────────────────────────────────
+web/node_modules/
+web/dist/
+web/.angular/
+web/.sass-cache/
+
+# ─── Environment (NEVER commit real values) ─
+.env
+.env.local
+.env.development
+.env.production
+*.env
+
+# ─── Docker ─────────────────────────────────
+infra/*.log
+
+# ─── OS ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
